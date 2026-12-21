@@ -7,7 +7,8 @@ This is a 555 LED chaser that flashes 1o LEDS in a sequence. It uses a 4017 to r
 
 ![schematic](https://cdn.hackclub.com/01a29614-e76a-7275-959f-7455a1257eb4/Screenshot%202026-12-20%20192233.png)
 
-![PCB](https://cdn.hackclub.com/01a29614-e69c-7f0f-bbfe-1500319fad9e/Screenshot%202026-12-20%20192208.png)
+<img width="1248" height="802" alt="image" src="https://github.com/user-attachments/assets/d46e7397-a6f7-43b4-a44c-94471dc21294" />
+
 
 
 ## Bill of Materials (BOM)
