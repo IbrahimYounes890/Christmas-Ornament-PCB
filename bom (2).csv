@@ -1,0 +1,13 @@
+Item #,Item,Reference,Quantity,Price (USD)
+1,NE555P Timer IC,U1,1,0.59
+2,CD4017 Decade Counter IC,U2,1,1.39
+3,1 uF Capacitor,C2,1,0.1
+4,0.01 uF Polarized Capacitor,C1,1,1.87
+5,50 kOhm Potentiometer,RV1,1,3.07
+6,1 kOhm Resistor (5 pcs),R13,5,0.16
+7,470 Ohm Resistor,R1,1,0.16
+8,LED (5mm / 3mm),D1-D10,10,2.6
+9,"2-Pin Header (1x02, 2.54mm)",J1,1,0.16
+,Parts Subtotal,,,10.1
+,PCB Shipping,,,2.0
+,Grand Total,,,12.1
